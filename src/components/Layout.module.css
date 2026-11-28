@@ -1,0 +1,31 @@
+.main {
+  max-width: var(--content-width);
+  min-height: calc(100vh - var(--header-height) - 70px);
+  margin: 0 auto;
+  padding: 1.25rem 1rem 2rem;
+}
+
+.footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem;
+  max-width: var(--content-width);
+  margin: 0 auto;
+  padding: 1rem;
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  border-top: 1px solid var(--color-border);
+}
+
+.skip {
+  position: absolute;
+  left: -999px;
+  top: 0.5rem;
+  z-index: 200;
+  padding: 0.5rem 1rem;
+  color: var(--color-on-primary);
+  background: var(--color-primary);
+  border-radius: var(--radius-sm);
+}
+.skip:focus { left: 0.5rem; }
