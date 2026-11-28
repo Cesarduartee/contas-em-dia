@@ -1,0 +1,19 @@
+[
+  { "id": "c-001", "name": "Aluguel do apartamento", "category": "Moradia", "amount": 1450.0, "dueRef": { "monthOffset": 0, "day": 5 }, "paid": true, "recurring": true, "notes": "Pagar por transferência para a imobiliária (dados fictícios)." },
+  { "id": "c-002", "name": "Condomínio", "category": "Moradia", "amount": 420.0, "dueRef": { "monthOffset": 0, "day": 8 }, "paid": true, "recurring": true, "notes": "" },
+  { "id": "c-003", "name": "Energia elétrica", "category": "Energia", "amount": 187.45, "dueRef": { "monthOffset": 0, "day": 12 }, "paid": true, "recurring": true, "notes": "Consumo acima da média no mês anterior." },
+  { "id": "c-004", "name": "Água e esgoto", "category": "Água", "amount": 96.3, "dueRef": { "monthOffset": 0, "day": 15 }, "paid": true, "recurring": true, "notes": "" },
+  { "id": "c-005", "name": "Internet fibra 500 MB", "category": "Internet e telefone", "amount": 119.9, "dueRef": { "monthOffset": 0, "day": 10 }, "paid": true, "recurring": true, "notes": "" },
+  { "id": "c-006", "name": "Plano de celular", "category": "Internet e telefone", "amount": 59.9, "dueRef": { "monthOffset": 0, "day": 20 }, "paid": false, "recurring": true, "notes": "" },
+  { "id": "c-007", "name": "Cartão de crédito", "category": "Cartão de crédito", "amount": 1234.56, "dueRef": { "monthOffset": 0, "day": 25 }, "paid": false, "recurring": false, "notes": "Fatura fictícia de exemplo." },
+  { "id": "c-008", "name": "Mensalidade da academia", "category": "Saúde", "amount": 109.0, "dueRef": { "monthOffset": 0, "day": 3 }, "paid": true, "recurring": true, "notes": "" },
+  { "id": "c-009", "name": "Plano de saúde", "category": "Saúde", "amount": 389.7, "dueRef": { "monthOffset": 0, "day": 28 }, "paid": false, "recurring": true, "notes": "" },
+  { "id": "c-010", "name": "Streaming de vídeo", "category": "Assinaturas", "amount": 39.9, "dueRef": { "monthOffset": 0, "day": 18 }, "paid": true, "recurring": true, "notes": "" },
+  { "id": "c-011", "name": "Assinatura de música", "category": "Assinaturas", "amount": 21.9, "dueRef": { "monthOffset": 0, "day": 22 }, "paid": false, "recurring": true, "notes": "" },
+  { "id": "c-012", "name": "Curso de inglês", "category": "Educação", "amount": 275.0, "dueRef": { "monthOffset": 0, "day": 7 }, "paid": true, "recurring": true, "notes": "" },
+  { "id": "c-013", "name": "Seguro do carro (parcela)", "category": "Transporte", "amount": 212.8, "dueRef": { "monthOffset": -1, "day": 27 }, "paid": false, "recurring": false, "notes": "Parcela 4 de 10. Verificar se há multa por atraso." },
+  { "id": "c-014", "name": "Gás de cozinha", "category": "Outros", "amount": 135.0, "dueRef": { "monthOffset": -1, "day": 29 }, "paid": false, "recurring": false, "notes": "" },
+  { "id": "c-015", "name": "Aluguel do apartamento", "category": "Moradia", "amount": 1450.0, "dueRef": { "monthOffset": 1, "day": 5 }, "paid": false, "recurring": true, "notes": "" },
+  { "id": "c-016", "name": "Internet fibra 500 MB", "category": "Internet e telefone", "amount": 119.9, "dueRef": { "monthOffset": 1, "day": 10 }, "paid": false, "recurring": true, "notes": "" },
+  { "id": "c-017", "name": "Parcela do IPVA", "category": "Transporte", "amount": 318.25, "dueRef": { "monthOffset": 1, "day": 15 }, "paid": false, "recurring": false, "notes": "" }
+]
