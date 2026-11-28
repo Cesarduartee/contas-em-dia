@@ -1,0 +1,13 @@
+.breadcrumb ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0 0 1rem;
+  padding: 0;
+  list-style: none;
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+}
+
+.breadcrumb li + li::before { content: '›'; margin-right: 0.4rem; }
+.breadcrumb [aria-current='page'] { color: var(--color-text); font-weight: 600; }
